@@ -1,16 +1,16 @@
 {
   "app": "InCost",
-  "version": "0.9.50",
-  "date": "2026-11-22",
+  "version": "0.9.51",
+  "date": "2026-11-29",
   "notes": {
-    "uk": "🔗 Портал клієнта — одне постійне посилання: усі ваші пропозиції клієнту, статуси й «Замовити ще раз» з новими кількостями.\n📧 Тижневий звіт на пошту — підсумок тижня раз на 7 днів: хто чекає відповіді, що виграно, які ціни застаріли. Лише після вашої згоди й підтвердження адреси.\n🔁 Повтори в «Пакеті DXF» і 3D-друку — «Уже була» з ціною тоді й зараз; ☆ — у типові деталі. 3D-друк тепер теж у типових деталях і «Перерахунку цін».\n📐 Допуски ISO 286 — будь-яке поле a…zc / A…ZC, IT1–IT18 до 500 мм: відхилення, межі й таблиця за всіма розмірами.\n🧩 Креслення — сітки отворів ланцюжком «39×12=468», великі моделі відкриваються вдвічі швидше.\n🔩 Нові марки й прокат — S275…S700MC, Hardox, 42CrMo4, нержавійки, алюміній, пластики; смуга, пруток, труба.\n🎬 Анімовані уроки для всіх нових функцій.",
-    "en": "InCost 0.9.50 — customer portal, weekly email report, ISO 286 tolerances and new grades\n\n🔗 Customer portal — one permanent link: all your quotes to the customer, their status and “Order again” with new quantities.\n📧 Weekly report by email — the week’s summary every 7 days: who is waiting for an answer, what you won, which prices are out of date. Only after your consent and address confirmation.\n🔁 Repeats in Batch DXF and 3D printing — “Done before” with the price then and now; ☆ adds it to standard parts. 3D printing now works in standard parts and Repricing too.\n📐 ISO 286 tolerances — any class a…zc / A…ZC, IT1–IT18 up to 500 mm: deviations, limits and a table over all sizes.\n🧩 Drawings — hole grids as a chain “39×12=468”; large models open twice as fast.\n🔩 New grades and stock — S275…S700MC, Hardox, 42CrMo4, stainless, aluminium, plastics; flat bar, round bar, tube.\n🎬 Animated lessons for every new feature.",
-    "pl": "🔗 Портал клієнта — одне постійне посилання: усі ваші пропозиції клієнту, статуси й «Замовити ще раз» з новими кількостями.\n📧 Тижневий звіт на пошту — підсумок тижня раз на 7 днів: хто чекає відповіді, що виграно, які ціни застаріли. Лише після вашої згоди й підтвердження адреси.\n🔁 Повтори в «Пакеті DXF» і 3D-друку — «Уже була» з ціною тоді й зараз; ☆ — у типові деталі. 3D-друк тепер теж у типових деталях і «Перерахунку цін».\n📐 Допуски ISO 286 — будь-яке поле a…zc / A…ZC, IT1–IT18 до 500 мм: відхилення, межі й таблиця за всіма розмірами.\n🧩 Креслення — сітки отворів ланцюжком «39×12=468», великі моделі відкриваються вдвічі швидше.\n🔩 Нові марки й прокат — S275…S700MC, Hardox, 42CrMo4, нержавійки, алюміній, пластики; смуга, пруток, труба.\n🎬 Анімовані уроки для всіх нових функцій."
+    "uk": "",
+    "en": "",
+    "pl": ""
   },
   "resources": {
-    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.50.neu",
-    "size": 20593689,
-    "sha256": "751f8b70d3270d4a259d414724e8e470c0c5048a9c1d9a281be78dfc06f3299f",
-    "sig": "g7Yc9tVyt4Xr5ryKMHhNq_JPqPJb_iMdDLUno_Lm9OYKyAN3RVkkMQpwHjoLn6-EhCOtALCnwyEWgCnWe9jWkw"
+    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.51.neu",
+    "size": 20594513,
+    "sha256": "75e9e9393ad6f77d5bbb6c467a627609f9c8316e9ae0969757b9d9d611c08d8f",
+    "sig": "tnaGlWJ9EKMbPGf3WTEWQchAFSZSufV-op1rATG0FvymLG22FfHYKpKEfO06rf0gA15J2IbfLAqZJ-L10n0N9g"
   }
 }
