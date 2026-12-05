@@ -1,16 +1,16 @@
 {
   "app": "InCost",
-  "version": "0.9.51",
-  "date": "2026-11-29",
+  "version": "0.9.52",
+  "date": "2026-12-05",
   "notes": {
-    "uk": "",
-    "en": "",
-    "pl": ""
+    "uk": "⚡ Новим користувачам — одразу результат: у вітанні «Технологу і цеху» відкриває приклад деталі з уже порахованою ціною лазерного різання й гнуття, «3D-друк» — приклад моделі з ціною друку. Свій файл — кнопкою «Вибрати файл».\n✅ Розрахунки й ціни не змінились.",
+    "en": "New users see a result right away: in the welcome screen, “Manufacturing engineers and shops” opens a sample part with the laser cutting and bending price already calculated, and “3D printing” opens a sample model with its print price. Open your own file with “Choose file”.\n✅ Calculations and prices are unchanged.",
+    "pl": "⚡ Новим користувачам — одразу результат: у вітанні «Технологу і цеху» відкриває приклад деталі з уже порахованою ціною лазерного різання й гнуття, «3D-друк» — приклад моделі з ціною друку. Свій файл — кнопкою «Вибрати файл».\n✅ Розрахунки й ціни не змінились."
   },
   "resources": {
-    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.51.neu",
-    "size": 20594513,
-    "sha256": "75e9e9393ad6f77d5bbb6c467a627609f9c8316e9ae0969757b9d9d611c08d8f",
-    "sig": "tnaGlWJ9EKMbPGf3WTEWQchAFSZSufV-op1rATG0FvymLG22FfHYKpKEfO06rf0gA15J2IbfLAqZJ-L10n0N9g"
+    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.52.neu",
+    "size": 20596372,
+    "sha256": "08a9ce7f1709d0456188bf4a9e0386ba1eb5dd22f7a787da9884e7484d17ea65",
+    "sig": "pg5oL6qSOQcBKqZs9HGJvCM0r2SZH_AGBthZZzkDtZkXrSGcvQHSyaehmxJ7XiUCrWu1mg0MF7yaiwK6bZGR0g"
   }
 }
