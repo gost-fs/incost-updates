@@ -1,16 +1,16 @@
 {
   "app": "InCost",
-  "version": "0.9.53",
-  "date": "2026-12-10",
+  "version": "0.9.54",
+  "date": "2026-12-15",
   "notes": {
-    "uk": "КП, «Показати клієнту» й пропозиція посиланням тепер сходяться до цента: ціна × кількість = сума рядка, рядки = підсумок, підсумок − знижка + ПДВ = разом. Суми понад 100 000 — з копійками.\nℹ️ Через округлення підсумок КП може відрізнятися від попереднього на кілька копійок. Собівартість і маржа рахуються як раніше.\n🇪🇺 ПДВ 0% (експорт, reverse charge) тепер справді 0% — раніше бралось 20%.\n🌍 Точніші англійський і польський переклади: документ для клієнта — «Quote», довідка називає кнопки так, як на екрані.\n🛠 Виправлено: «€/kg» у Європі, крайні значення (величезний лист, сотні тисяч гибів) більше не вішають програму.",
-    "en": "🧾 Quotes, Show to client and quote links now add up to the cent: unit price × quantity = line total, lines = subtotal, subtotal − discount + VAT = total. Totals over 100 000 keep their cents.\nℹ️ Because of the rounding, a quote total can differ from before by a few cents. Costs and margins are calculated as before.\n🇪🇺 0% VAT (export, reverse charge) is now really 0% — previously 20% was used.\n🌍 Clearer English and Polish: the client document is now a “Quote”, and help names buttons exactly as on screen.\n🛠 Fixed: “€/kg” in Europe; extreme values (a huge sheet, hundreds of thousands of bends) no longer freeze the app.",
-    "pl": "КП, «Показати клієнту» й пропозиція посиланням тепер сходяться до цента: ціна × кількість = сума рядка, рядки = підсумок, підсумок − знижка + ПДВ = разом. Суми понад 100 000 — з копійками.\nℹ️ Через округлення підсумок КП може відрізнятися від попереднього на кілька копійок. Собівартість і маржа рахуються як раніше.\n🇪🇺 ПДВ 0% (експорт, reverse charge) тепер справді 0% — раніше бралось 20%.\n🌍 Точніші англійський і польський переклади: документ для клієнта — «Quote», довідка називає кнопки так, як на екрані.\n🛠 Виправлено: «€/kg» у Європі, крайні значення (величезний лист, сотні тисяч гибів) більше не вішають програму."
+    "uk": "Простіший перший запуск: на стартовому екрані тепер велика зона — перетягніть свій DXF, PDF, STL або STEP і одразу отримайте розрахунок. Вікно Pro тепер показує ціну, а кнопка «Купити Pro» доступна завжди.",
+    "en": "Easier first launch: the welcome screen now has a large drop zone. Drag in your DXF, PDF, STL or STEP file and get a quote right away. The Pro window now shows the price, and the Buy Pro button is always available.",
+    "pl": "Łatwiejsze pierwsze uruchomienie: na ekranie startowym jest teraz duże pole. Przeciągnij plik DXF, PDF, STL lub STEP i od razu otrzymaj wycenę. Okno Pro pokazuje teraz cenę, a przycisk „Kup Pro” jest zawsze dostępny."
   },
   "resources": {
-    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.53.neu",
-    "size": 20597509,
-    "sha256": "037c8d7f24a5a0f42d4addbddd37e3064ea49cf2ea8c30637118668cb7e09432",
-    "sig": "b7je_x1Bwa0YdjRpI2iO7TfJTITg87NrdmLzEXnXoboxflzNWM3Rpz5cCQfRIC6a9zIT-6pSfzBoODzmibfaew"
+    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.54.neu",
+    "size": 20601824,
+    "sha256": "2ccf1617c2d3a37f00a108774fc8ace5a0d1bfd4271eff8964cd1d2ad45b8a5a",
+    "sig": "PhhzoLNIm2qZm1eh-yDMlOxFSj8XY2GnQG5a7b1hippkVgEvfSoTWdwuzQ5zxV6goh0eyjurf7X4uifEwBzQvQ"
   }
 }
