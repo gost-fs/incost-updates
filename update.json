@@ -1,16 +1,16 @@
 {
   "app": "InCost",
-  "version": "0.9.54",
-  "date": "2026-12-15",
+  "version": "0.9.55",
+  "date": "2026-12-26",
   "notes": {
-    "uk": "Простіший перший запуск: на стартовому екрані тепер велика зона — перетягніть свій DXF, PDF, STL або STEP і одразу отримайте розрахунок. Вікно Pro тепер показує ціну, а кнопка «Купити Pro» доступна завжди.",
-    "en": "Easier first launch: the welcome screen now has a large drop zone. Drag in your DXF, PDF, STL or STEP file and get a quote right away. The Pro window now shows the price, and the Buy Pro button is always available.",
-    "pl": "Łatwiejsze pierwsze uruchomienie: na ekranie startowym jest teraz duże pole. Przeciągnij plik DXF, PDF, STL lub STEP i od razu otrzymaj wycenę. Okno Pro pokazuje teraz cenę, a przycisk „Kup Pro” jest zawsze dostępny."
+    "uk": "InCost 0.9.55 — видно, звідки кожна цифра в ціні\n \n🧾 «З чого складається ціна»: кожна стаття, як її пораховано, час, вартість і звідки число. Зберігається в PDF.\n⏱ В «Обладнанні цеху» можна вписати підйом головки, повторні проколи, завантаження листа й годину верстата за статтями. Порожні поля рахуються як раніше.\n🏭 Числа, яких ви ще не вписали, позначено «типове». Усі разом вони в «Налаштуваннях».\n📐 Шари креслення: що різати, що гнути, що пропустити. Порівняння листів і технологій.\n⚠️ Деякі ціни зміняться: ціна за штуку в розкладці тепер містить увесь метал (сума за розкладку та сама), поправка за фактом діє й у розкладці, осьове коло в DXF не рахується як різ, у «Європі» година 3D-друку трохи вища.\n✋ Ціна матеріалу, вписана в розрахунку, і вписаний курс більше не замінюються.\n🛠 Виправлено: збережений розрахунок міг узяти геометрію іншого файлу.",
+    "en": "InCost 0.9.55 — a cutting price you can trace, number by number\n \n🧾 “What the price is made of”: each cost item, how it was calculated, time, cost and where the number comes from. Saves to PDF.\n⏱ In Shop equipment you can enter head lift, repeat pierces, sheet loading and an itemized machine hour. Empty fields are calculated as before.\n🏭 Numbers you haven’t entered yet are marked “typical”. They are all listed in Settings.\n📐 Drawing layers: what to cut, bend or skip. Compare sheets and technologies.\n⚠️ Some prices change: the price per piece in nesting now includes all the metal (the nesting total is the same), the correction from actuals also applies in nesting, a centre-line circle in a DXF is no longer counted as a cut, and in Europe the 3D printing hour is slightly higher.\n✋ A material price typed in the calculation and an exchange rate you typed are no longer replaced.\n🛠 Fixed: a reopened calculation could pick up the geometry of another file.",
+    "pl": "InCost 0.9.55 — видно, звідки кожна цифра в ціні\n \n🧾 «З чого складається ціна»: кожна стаття, як її пораховано, час, вартість і звідки число. Зберігається в PDF.\n⏱ В «Обладнанні цеху» можна вписати підйом головки, повторні проколи, завантаження листа й годину верстата за статтями. Порожні поля рахуються як раніше.\n🏭 Числа, яких ви ще не вписали, позначено «типове». Усі разом вони в «Налаштуваннях».\n📐 Шари креслення: що різати, що гнути, що пропустити. Порівняння листів і технологій.\n⚠️ Деякі ціни зміняться: ціна за штуку в розкладці тепер містить увесь метал (сума за розкладку та сама), поправка за фактом діє й у розкладці, осьове коло в DXF не рахується як різ, у «Європі» година 3D-друку трохи вища.\n✋ Ціна матеріалу, вписана в розрахунку, і вписаний курс більше не замінюються.\n🛠 Виправлено: збережений розрахунок міг узяти геометрію іншого файлу."
   },
   "resources": {
-    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.54.neu",
-    "size": 20601824,
-    "sha256": "2ccf1617c2d3a37f00a108774fc8ace5a0d1bfd4271eff8964cd1d2ad45b8a5a",
-    "sig": "PhhzoLNIm2qZm1eh-yDMlOxFSj8XY2GnQG5a7b1hippkVgEvfSoTWdwuzQ5zxV6goh0eyjurf7X4uifEwBzQvQ"
+    "url": "https://raw.githubusercontent.com/gost-fs/incost-updates/main/resources-0.9.55.neu",
+    "size": 20737999,
+    "sha256": "2dc2f4bc3668de5d3bcc75b82d8b4c5dd262f67f723f4675d85c662b4c62175c",
+    "sig": "ktd9nFnV8VkLx8mGe6oU2Ck6jWvfXFXAPgNty-hlKtnscQbVnQK8FAtAzwEAZ7ojBlLv9t3IGw9hIKs74eYV7w"
   }
 }
